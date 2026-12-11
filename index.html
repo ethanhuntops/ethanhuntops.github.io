@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sushil Bhojwani | Product Security Engineer &amp; Penetration Tester</title>
+  <meta name="description" content="Sushil Prakash Bhojwani, Senior Product Security Engineer and Penetration Tester with 8+ years in application security, Active Directory pentesting, incident response support and DevSecOps. OSCP, CRTP, CEH.">
+  <meta name="author" content="Sushil Prakash Bhojwani">
+  <meta property="og:title" content="Sushil Bhojwani | Product Security Engineer">
+  <meta property="og:description" content="8+ years in application security, penetration testing, AD security and DevSecOps. OSCP · CRTP · CEH.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/profile.jpg">
+  <meta name="theme-color" content="#0a0f1a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230a0f1a'/><text x='5' y='22' font-family='monospace' font-size='16' fill='%2334d399'>&gt;_</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home"><span class="prompt">&gt;_</span> sushil<span class="accent">.sec</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#research">Research</a>
+        <a href="#contact" class="btn btn-sm btn-outline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow mono"><span class="status-dot" aria-hidden="true"></span> Open to security opportunities</p>
+          <h1>Sushil Prakash<br><span class="accent">Bhojwani</span></h1>
+          <p class="role mono">Senior Product Security Engineer · Penetration Tester · Security Consultant</p>
+          <p class="lede">
+            I break applications, Active Directory environments and cloud setups before attackers do, then
+            work with engineering teams to fix what I find. 8+ years across AppSec, offensive security,
+            incident response support and DevSecOps.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get in touch</a>
+            <a href="Sushil-Bhojwani-Resume.pdf" class="btn btn-outline" download>Download résumé</a>
+          </div>
+
+          <div class="terminal" role="img" aria-label="Terminal showing a whoami summary">
+            <div class="terminal-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="terminal-title mono">sushil@sec: ~</span>
+            </div>
+            <pre class="terminal-body mono" id="terminal-body"><span class="t-prompt">$</span> whoami
+<span class="t-out">sushil_bhojwani: product security engineer</span>
+<span class="t-prompt">$</span> cat certs.txt
+<span class="t-out">OSCP  CRTP  CEH</span>
+<span class="t-prompt">$</span> uptime --in-security
+<span class="t-out">8+ years, 5 organisations, 100s of assessments</span>
+<span class="t-prompt">$</span> <span class="cursor">▋</span></pre>
+          </div>
+        </div>
+
+        <!-- PROFILE PHOTO: put your headshot at website/images/profile.jpg -->
+        <div class="hero-photo">
+          <div class="photo-frame img-slot" data-fallback="SB">
+            <img src="images/profile.jpg" alt="Portrait of Sushil Bhojwani" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            <span class="slot-hint mono">images/profile.jpg</span>
+          </div>
+          <div class="photo-tag mono"><span class="accent">●</span> Pune, India</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats" aria-label="Highlights">
+          <li><span class="stat-num">8</span><span class="stat-plus">+</span><span class="stat-label">Years in security</span></li>
+          <li><span class="stat-num">100</span><span class="stat-plus">+</span><span class="stat-label">Application assessments at Indusface</span></li>
+          <li><span class="stat-num">300</span><span class="stat-plus">+</span><span class="stat-label">High-severity vulns remediated in 6 months</span></li>
+          <li><span class="stat-num">3</span><span class="stat-plus"></span><span class="stat-label">Offensive security certifications</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2 class="section-title"><span class="mono accent">01.</span> About</h2>
+        <div class="about-body">
+          <p>
+            I'm a security engineer who has grown from hands-on penetration testing into an all-round
+            security role. At <strong>NielsenIQ</strong> I assess web applications, APIs and cloud environments,
+            pentest the Active Directory environment alongside other security teams, join incident bridge
+            calls for recent web-technology vulnerabilities to verify fixes are actually in place, and
+            help shape security work during PI Planning.
+          </p>
+          <p>
+            Before that I ran quarterly SAST, SCA, DAST and pentest cycles at <strong>Volkswagen ITS</strong>,
+            delivered web, API, mobile, infrastructure and cloud assessments for clients at
+            <strong>Accenture</strong>, and worked on-site with BFSI and government clients at
+            <strong>Indusface</strong> and <strong>Securin</strong>.
+          </p>
+          <p>
+            I care about findings that get fixed: clear reports, practical remediation advice, and
+            teaching developers to write secure code in the first place.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERTISE ================= -->
+    <section id="expertise" class="section alt">
+      <div class="container">
+        <h2 class="section-title"><span class="mono accent">02.</span> Expertise</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z M4 9h16 M8 13l2 2-2 2 M12 17h4"/></svg>
+            </div>
+            <h3>Application Security</h3>
+            <p>Manual and tool-assisted testing of web, mobile and API applications, from recon to exploitation and reporting.</p>
+            <ul class="tags mono"><li>Web</li><li>Mobile</li><li>API</li><li>OWASP</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5 M12 12l-6 5 M12 12l6 5"/></svg>
+            </div>
+            <h3>Active Directory &amp; Red Team</h3>
+            <p>Penetration testing of AD environments, coordinated across security teams from planning through remediation.</p>
+            <ul class="tags mono"><li>AD</li><li>Red Teaming</li><li>CRTP</li><li>OSCP</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z M12 8v5 M12 16v.5"/></svg>
+            </div>
+            <h3>Incident Response Support</h3>
+            <p>Joining incident bridge calls for emerging web-technology vulnerabilities, analysing impact and verifying that fixes are applied.</p>
+            <ul class="tags mono"><li>Bridge calls</li><li>Triage</li><li>Fix validation</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3 M20 12a8 8 0 0 1-14 5.3 M18 3v4h-4 M6 21v-4h4"/></svg>
+            </div>
+            <h3>DevSecOps</h3>
+            <p>Security checks and vulnerability scanning embedded in CI/CD pipelines, with SAST, SCA and DAST programmes.</p>
+            <ul class="tags mono"><li>CI/CD</li><li>SAST</li><li>SCA</li><li>DAST</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/></svg>
+            </div>
+            <h3>Cloud &amp; Infrastructure</h3>
+            <p>Azure configuration reviews, Kubernetes reviews, network and infrastructure penetration testing.</p>
+            <ul class="tags mono"><li>Azure</li><li>Kubernetes</li><li>Network</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6 M15 15c3 0 5 1.8 5 5"/></svg>
+            </div>
+            <h3>Consulting &amp; Enablement</h3>
+            <p>Risk-focused reports for stakeholders, remediation guidance, security awareness sessions, mentoring and PI Planning.</p>
+            <ul class="tags mono"><li>Reporting</li><li>Training</li><li>PI Planning</li></ul>
+          </article>
+        </div>
+
+        <div class="toolbox reveal">
+          <h3 class="mono"><span class="accent">$</span> ls ~/tools</h3>
+          <ul class="tags mono">
+            <li>Burp Suite</li><li>Nmap</li><li>Nessus</li><li>AppScan</li><li>WebInspect</li>
+            <li>Veracode</li><li>Apktool</li><li>Appie</li><li>Pentestbox</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <!-- COMPANY LOGOS: website/images/logos/{niq,volkswagen,accenture,indusface,securin}.png -->
+    <section id="experience" class="section">
+      <div class="container narrow">
+        <h2 class="section-title"><span class="mono accent">03.</span> Experience</h2>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="logo img-slot" data-fallback="NIQ">
+              <img src="images/logos/niq.png" alt="NielsenIQ logo" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <div class="job-body">
+              <p class="job-dates mono">May 2025 – Present</p>
+              <h3>Senior Product Security Engineer</h3>
+              <p class="job-company">NielsenIQ (NIQ) · Pune</p>
+              <ul>
+                <li>Security assessments of web applications, APIs and cloud environments to find attack vectors and security gaps.</li>
+                <li>Penetration testing of the Active Directory environment, coordinating with multiple security teams.</li>
+                <li>Incident bridge calls for recent web-technology incidents, analysing impact and verifying fixes were applied.</li>
+                <li>Contributing to PI (Program Increment) Planning for security work.</li>
+                <li>Integrated security checks and vulnerability scanning into CI/CD pipelines.</li>
+                <li>Security awareness and secure-coding sessions; detailed risk-based assessment reports.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="logo img-slot" data-fallback="VW">
+              <img src="images/logos/volkswagen.png" alt="Volkswagen logo" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <div class="job-body">
+              <p class="job-dates mono">Feb 2024 – May 2025</p>
+              <h3>Senior Penetration Tester</h3>
+              <p class="job-company">Volkswagen Group Technology Solutions India (VW ITS) · Pune</p>
+              <ul>
+                <li>Security assessments of IT systems, from CIA classification to minimum security requirements and control verification.</li>
+                <li>Quarterly SAST, SCA, DAST and penetration testing of intranet and internet-facing web applications.</li>
+                <li>Advised developer teams on mitigation strategies; ran awareness sessions on IT and application security policy.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="logo img-slot" data-fallback="ACN">
+              <img src="images/logos/accenture.png" alt="Accenture logo" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <div class="job-body">
+              <p class="job-dates mono">Apr 2021 – Feb 2024</p>
+              <h3>Senior Delivery Security Analyst</h3>
+              <p class="job-company">Accenture · Bengaluru</p>
+              <ul>
+                <li>Web, API, mobile and infrastructure penetration testing, DAST and SAST for multiple clients.</li>
+                <li>Azure Configuration Review and Kubernetes Review projects as part of cloud security assessments.</li>
+                <li>Custom client reports and fix recommendations for development teams.</li>
+                <li>Received the <strong>“Security Warrior”</strong> SPOT award, December 2021.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="logo img-slot" data-fallback="IF">
+              <img src="images/logos/indusface.png" alt="Indusface logo" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <div class="job-body">
+              <p class="job-dates mono">Jun 2020 – Apr 2021</p>
+              <h3>Information Security Analyst</h3>
+              <p class="job-company">Indusface · Vadodara</p>
+              <ul>
+                <li>100+ application assessments for BFSI, gift-card and government clients.</li>
+                <li>Penetration testing of 30+ applications for IndusInd Bank across two quarters.</li>
+                <li>Standardised the mobile application pentest process; mentored new joiners.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="logo img-slot" data-fallback="SC">
+              <img src="images/logos/securin.png" alt="Securin logo" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <div class="job-body">
+              <p class="job-dates mono">Jul 2018 – Mar 2020</p>
+              <h3>Security Analyst</h3>
+              <p class="job-company">Securin Inc. (formerly Cyber Security Works) · Chennai &amp; Mumbai</p>
+              <ul>
+                <li>Application, mobile, API and network assessments for BFSI, government and equities clients.</li>
+                <li>Closed 300+ high-severity vulnerabilities in 6 months working on-site with dev teams; reported to DGMs and AVPs.</li>
+                <li>On-site at Worldline, Mumbai for over a year handling manual and automated pentest engagements.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <!-- CERT BADGES: website/images/certs/{oscp,crtp,ceh}.png -->
+    <section id="certifications" class="section alt">
+      <div class="container">
+        <h2 class="section-title"><span class="mono accent">04.</span> Certifications</h2>
+        <div class="certs">
+          <article class="cert reveal">
+            <div class="badge img-slot" data-fallback="OSCP">
+              <img src="images/certs/oscp.png" alt="OSCP badge" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <h3>OSCP</h3>
+            <p>Offensive Security Certified Professional</p>
+            <a class="verify mono" href="https://www.credential.net/b9f8c054-b8d0-44a9-bda5-f44a40c2d92f" target="_blank" rel="noopener">verify credential ↗</a>
+          </article>
+          <article class="cert reveal">
+            <div class="badge img-slot" data-fallback="CRTP">
+              <img src="images/certs/crtp.png" alt="CRTP badge" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <h3>CRTP</h3>
+            <p>Certified Red Team Professional</p>
+            <a class="verify mono" href="https://www.credential.net/37e816de-f99b-41f9-ae35-a86a9f1d1983" target="_blank" rel="noopener">verify credential ↗</a>
+          </article>
+          <article class="cert reveal">
+            <div class="badge img-slot" data-fallback="CEH">
+              <img src="images/certs/ceh.png" alt="CEH badge" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            </div>
+            <h3>CEH</h3>
+            <p>Certified Ethical Hacker</p>
+            <span class="verify mono muted">EC-Council</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section id="research" class="section">
+      <div class="container narrow">
+        <h2 class="section-title"><span class="mono accent">05.</span> Research &amp; Recognition</h2>
+        <ul class="research">
+          <li class="reveal">
+            <span class="research-type mono">blog</span>
+            <div>
+              <h3><a href="https://medium.com/@_sushil/oat2dex-android-pentesting-6f99e9c57198" target="_blank" rel="noopener">OAT2DEX: Android Pentesting ↗</a></h3>
+              <p>A write-up on using oat2dex during Android application penetration testing.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="research-type mono">talk</span>
+            <div>
+              <h3><a href="https://null.community/event_sessions/2319-android-pentesting-oat2dex" target="_blank" rel="noopener">Speaker at Null Meet: Android Pentesting: OAT2DEX ↗</a></h3>
+              <p>Presented the technique to the null community, December 2018.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="research-type mono">hall of fame</span>
+            <div>
+              <h3><a href="https://security.oppo.com/en/charts" target="_blank" rel="noopener">OPPO Security Response Center ↗</a></h3>
+              <p>Reported vulnerabilities and was listed in the Hall of Fame, December 2018.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="research-type mono">award</span>
+            <div>
+              <h3>“Security Warrior”, Accenture SPOT Award</h3>
+              <p>For exceptional performance and project contributions, December 2021.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section alt">
+      <div class="container narrow center">
+        <h2 class="section-title center"><span class="mono accent">06.</span> Contact</h2>
+        <p class="lede">
+          Hiring for product security, penetration testing or AppSec? Or want a second pair of eyes on
+          something? My inbox is open.
+        </p>
+        <div class="contact-links">
+          <a class="contact-card" href="mailto:sushilbhojwani6@gmail.com">
+            <span class="mono muted">email</span>
+            <span>sushilbhojwani6@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/sushil-bhojwani/" target="_blank" rel="noopener">
+            <span class="mono muted">linkedin</span>
+            <span>in/sushil-bhojwani ↗</span>
+          </a>
+          <a class="contact-card" href="https://medium.com/@_sushil" target="_blank" rel="noopener">
+            <span class="mono muted">medium</span>
+            <span>@_sushil ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <span>© <span id="year">2026</span> Sushil Prakash Bhojwani</span>
+      <span class="muted">built with plain HTML/CSS · no trackers</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
